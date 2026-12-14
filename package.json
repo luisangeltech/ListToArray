@@ -1,17 +1,22 @@
 {
-  "name": "listtoarray",
-  "version": "1.0.0",
-  "description": "Genera un arreglo con la extraccion del campo lista",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Luis Angel Peña Zuñiga",
-  "license": "ISC",
   "dependencies": {
-    "chardet": "^0.7.0",
-    "fs": "0.0.1-security",
-    "iconv-lite": "^0.4.24",
-    "path": "^0.12.7"
-  }
+    "iconv-lite": "^0.5.2",
+    "ramda": "^0.26.1",
+    "chardet": "^0.8.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "verify": "npm test",
+    "start": "node src/ExtractorListasIntelisis/index.js",
+    "extraer:listas": "node src/ExtractorListasIntelisis/index.js"
+  },
+  "version": "2.0.0",
+  "description": "Extrae listas y campos de configuracion de componentes Intelisis.",
+  "author": "Luis Angel Peña",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC",
+  "main": "src/ExtractorListasIntelisis/index.js",
+  "name": "intelisis-extractor-listas"
 }
