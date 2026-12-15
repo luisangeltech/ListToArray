@@ -1,5 +1,3 @@
-C:\Users\lapena\Documents\Luis Angel\Sección Mavi\Intelisis\Intelisis5000\Reportes MAVI\ArtDisponibleAlm_VIS_MAVI.esp
-
 SQL=(Lista)
 [ArtDisponibleAlm.vis/Vista.SQL]
 (Inicio)=Select GrupoAlmacen
